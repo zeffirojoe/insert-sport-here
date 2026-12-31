@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Insert Sport Here</title>
+<meta name="description" content="Every sport is five blanks. Fill them in and play it: soccer, bowling, or frying-panning a watermelon through hoops on the moon. Alone or with friends by code.">
+<meta property="og:title" content="Insert Sport Here">
+<meta property="og:description" content="Every sport is five blanks. Fill them in and play it, alone or with friends by code.">
+<meta property="og:image" content="https://zeffirojoe.github.io/browser-games/covers/insert-sport-here.jpg">
+<meta name="theme-color" content="#4fa93d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%234fa93d'/%3E%3Cpath d='M4 25h24' stroke='%23fff' stroke-width='3'/%3E%3Ccircle cx='16' cy='14' r='7' fill='%23ffe14a' stroke='%2315131c' stroke-width='2.5'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-BsIJbFG_.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Drb9C-4W.css">
+</head>
+<body>
+<canvas id="view" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<section id="hud" hidden>
+  <div id="score"><b class="red"><i></i><span></span></b><em></em><b class="blue"><span></span><i></i></b></div>
+  <div id="info"></div>
+  <button id="pause" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div id="meter"><i></i><b></b></div>
+  <div id="hint"></div>
+  <div id="stick"><i></i></div>
+  <button id="btnB" class="pad" aria-label="Jump">Jump</button>
+  <button id="btnA" class="pad" aria-label="Action"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/></svg><span></span></button>
+</section>
+<div id="big" aria-live="polite"></div>
+
+<main id="card">
+  <div class="turf">
+    <h1>Insert <span class="tape">sport</span> here</h1>
+    <div id="room"></div>
+    <p id="say"></p>
+    <p id="called"></p>
+    <div id="go"></div>
+    <div id="chips"></div>
+  </div>
+</main>
+
+<div id="screen" hidden></div>
+<div id="sheet" hidden></div>
+<div id="note" role="status"></div>
+</body>
+</html>
